@@ -1,10 +1,9 @@
 # Unreleased
 
-## Added
-
-## Fixed
-
 ## Changed
+
+- Bump dependencies, pulls in new lambdaisland/classpath with a fix for
+  completion of dynamically loaded dependencies in Emacs
 
 # 0.56.251-alpha (2026-10-03 / 353e73a)
 
@@ -50,6 +49,7 @@
 # 0.50.226-alpha (2026-06-19 / 6cde6c7)
 
 ## Fixed
+
 - Preserve & relativize to JVM proc root the shadow-cljs  per-build
   `[:js-options :js-package-dirs]`.
 
@@ -65,8 +65,6 @@
 
 # 0.48.215-alpha (2026-03-04 / 2094974)
 
-## Added
-
 ## Fixed
 
 - Preserve per-build `:js-options` in `merged-shadow-config`. Previously the
@@ -76,17 +74,11 @@
   and submodule builds get `:js-package-dirs` merged into their existing
   `:js-options` rather than replacing them.
 
-## Changed
-
 # 0.47.210-alpha (2026-03-02 / 54388ed)
 
 ## Added
 
 - Added `:extra-java-args`, especially useful from `deps.local.edn`
-
-## Fixed
-
-## Changed
 
 # 0.46.204-alpha (2026-02-04 / e3cc411)
 

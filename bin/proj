@@ -20,7 +20,6 @@
   :inception-year            2022
   :description               "Clojure dev process launcher"
   :group-id                  "com.lambdaisland"
-  :version-qualifier         "alpha"
   :pre-release-hook          set-launchpad-version
   :aliases-as-scope-provided [:clojure]})
 
